@@ -1,0 +1,26 @@
+{
+  "name": "sellgo-vietnam",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview --port 4173",
+    "images": "node scripts/optimize-images.mjs ..",
+    "test": "node --experimental-strip-types src/calc.test.ts"
+  },
+  "dependencies": {
+    "gsap": "3.12.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "4.3.4",
+    "sharp": "0.33.5",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

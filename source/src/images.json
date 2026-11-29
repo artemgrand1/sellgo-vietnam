@@ -1,0 +1,194 @@
+{
+  "hero-suitcase": {
+    "w": 1056,
+    "h": 1181,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "hero-boxes": {
+    "w": 1296,
+    "h": 941,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "hero-living-room": {
+    "w": 1432,
+    "h": 874,
+    "alpha": true,
+    "widths": [
+      480,
+      960
+    ]
+  },
+  "hero-scooter": {
+    "w": 1078,
+    "h": 1008,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "step-01-photo": {
+    "w": 1169,
+    "h": 1161,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "step-02-valuation": {
+    "w": 1175,
+    "h": 959,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "step-03-listing": {
+    "w": 1358,
+    "h": 854,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "step-04-payment": {
+    "w": 1146,
+    "h": 869,
+    "alpha": true,
+    "widths": [
+      360,
+      720
+    ]
+  },
+  "category-scooter": {
+    "w": 1022,
+    "h": 1013,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-furniture": {
+    "w": 1404,
+    "h": 875,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-appliances": {
+    "w": 1154,
+    "h": 1076,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-electronics": {
+    "w": 1381,
+    "h": 758,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-sport": {
+    "w": 1212,
+    "h": 997,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-kids": {
+    "w": 1388,
+    "h": 976,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-home": {
+    "w": 1424,
+    "h": 964,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "category-other": {
+    "w": 1536,
+    "h": 1024,
+    "alpha": false,
+    "widths": [
+      320,
+      640
+    ]
+  },
+  "background-danang-bridge": {
+    "w": 1774,
+    "h": 887,
+    "alpha": false,
+    "widths": [
+      640,
+      820,
+      1280,
+      1774
+    ]
+  },
+  "background-danang-coast": {
+    "w": 1774,
+    "h": 887,
+    "alpha": false,
+    "widths": [
+      640,
+      1024,
+      1774
+    ]
+  },
+  "finance-calculator": {
+    "w": 1107,
+    "h": 955,
+    "alpha": true,
+    "widths": [
+      280,
+      560
+    ]
+  },
+  "finance-money": {
+    "w": 1360,
+    "h": 767,
+    "alpha": true,
+    "widths": [
+      280,
+      560
+    ]
+  },
+  "final-suitcase": {
+    "w": 817,
+    "h": 1165,
+    "alpha": true,
+    "widths": [
+      320,
+      640
+    ]
+  }
+}
