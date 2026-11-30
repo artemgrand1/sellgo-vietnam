@@ -5,24 +5,24 @@ export const LOCALE: Record<Lang, string> = { ru: "ru-RU", en: "en-US", vi: "vi-
 
 const ru = {
   meta: {
-    title: "Sell&Go VIETNAM — продажа вещей перед переездом в Дананге",
+    title: "Sell&Go VIETNAM — поможем быстро продать ваши вещи во Вьетнаме",
     description:
-      "Пришлите фото или видео вещей в Zalo или WhatsApp. Мы оценим их, найдём местных покупателей в Дананге и согласуем с вами цену. Комиссия 25–30% только с продажи.",
+      "Пришлите фото или видео вещей в Zalo или WhatsApp. Мы оценим их, найдём местных покупателей и согласуем с вами цену. Комиссия от 15 до 30% только с продажи.",
   },
-  brandTag: "Продажа вещей для релокантов в Дананге",
+  brandTag: "Продажа ненужных вещей по всему Вьетнаму",
   nav: { how: "Как это работает", what: "Что продаём", price: "Комиссия", faq: "FAQ", cta: "Оценить вещи", menu: "Меню", close: "Закрыть меню", main: "Основная навигация", lang: "Язык сайта" },
   hero: {
-    place: "Да Нанг, Вьетнам",
+    place: "Вьетнам",
     h1a: "Мы продаём ваши вещи.",
-    h1b: "Вы спокойно уезжаете.",
-    lede: "Пришлите фото или видео вещей в Zalo или WhatsApp. Мы оценим их, найдём местных покупателей и согласуем с вами цену. Вы занимаетесь переездом.",
+    h1b: "Вы получаете деньги.",
+    lede: "Хотите побыстрее продать ненужную вещь? Уезжаете, нужны деньги или просто решили продать вещи, но никак не можете найти покупателей? Пришлите фото или видео в Zalo или WhatsApp. Мы оценим вещи, найдём местных покупателей и согласуем с вами цену.",
     points: [
       { t: "Оценка по фото", d: "Без выезда и встреч" },
       { t: "Местные покупатели", d: "Общаемся на вьетнамском" },
       { t: "Комиссия с продажи", d: "Нет продажи — нет оплаты" },
     ],
   },
-  cta: { zalo: "Написать в Zalo", wa: "Написать в WhatsApp", waDraft: "Здравствуйте! Хочу оценить вещи для продажи в Дананге. Сейчас пришлю фото или видео.", copy: "Скопировать текст для Zalo", copied: "Текст скопирован", copyFail: "Не удалось скопировать. Выделите текст вручную." },
+  cta: { zalo: "Написать в Zalo", wa: "Написать в WhatsApp", waDraft: "Здравствуйте! Хочу оценить вещи для продажи. Сейчас пришлю фото или видео.", copy: "Скопировать текст для Zalo", copied: "Текст скопирован", copyFail: "Не удалось скопировать. Выделите текст вручную." },
   glance: {
     title: "Коротко о сервисе",
     items: [
@@ -37,19 +37,19 @@ const ru = {
     p: "Вы пишете нам в мессенджер. Всё остальное мы делаем сами и держим вас в курсе.",
     steps: [
       { t: "Отправьте фото или видео", d: "Снимите вещи и пришлите в Zalo или WhatsApp. Можно сразу всё одним списком." },
-      { t: "Получите оценку", d: "Мы смотрим местные цены и предлагаем реальную стоимость для продажи в Дананге." },
+      { t: "Получите оценку", d: "Мы смотрим местные цены и предлагаем реальную стоимость для продажи." },
       { t: "Мы найдём покупателя и согласуем с вами цену", d: "Размещаем объявления на вьетнамских площадках, общаемся с покупателями и передаём вам предложения. Цену подтверждаете вы." },
-      { t: "Получите деньги после продажи", d: "Передачу вещи согласуем по сделке. Комиссия 25–30% удерживается из суммы продажи." },
+      { t: "Получите деньги после продажи", d: "Передачу вещи согласуем по сделке. Комиссия от 15 до 30% удерживается из суммы продажи." },
     ],
     tag: "Ваша цена",
     tagSub: "подтверждаете вы",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "Покупатель нашёлся"],
-    shareYou: "Вам 70–75%",
-    shareFee: "Комиссия 25–30%",
+    shareYou: "Вам 70–85%",
+    shareFee: "Комиссия 15–30%",
   },
   what: {
     eyebrow: "Что продаём",
-    h2: "Всё, что не поедет с вами",
+    h2: "Всё, что вам больше не нужно",
     p: "Если вещи нет в списке, пришлите фото. Скажем, найдётся ли на неё покупатель.",
     items: [
       { t: "Байки и скутеры", d: "Honda, Yamaha, Vespa" },
@@ -64,7 +64,7 @@ const ru = {
   },
   price: {
     eyebrow: "Комиссия",
-    big: "25–30%",
+    big: "15–30%",
     h2: "Платите только после продажи",
     list: ["Оценка по фото или видео без оплаты", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
     noPrepay: "Без предоплаты, выкупа вещей и хранения на складе.",
@@ -126,7 +126,7 @@ const ru = {
     eyebrow: "FAQ",
     h2: "Частые вопросы",
     items: [
-      { q: "Сколько стоит услуга?", a: "25–30% от суммы состоявшейся продажи. Точный процент согласуем до размещения объявлений." },
+      { q: "Сколько стоит услуга?", a: "От 15 до 30% от суммы состоявшейся продажи. Точный процент согласуем до размещения объявлений." },
       { q: "Что если вещи не продадутся?", a: "Тогда вы ничего не платите. Предоплаты нет." },
       { q: "Кто определяет окончательную цену?", a: "Вы. Мы предлагаем цену по местному рынку и передаём предложения покупателей, а вы подтверждаете сделку." },
       { q: "Нужно ли куда-то везти вещи?", a: "Нет, склада у нас нет. Время и место передачи вещи согласуем по каждой сделке." },
@@ -134,14 +134,14 @@ const ru = {
     ],
   },
   final: {
-    eyebrow: "Уезжаете скоро?",
+    eyebrow: "Хотите продать вещи?",
     h2: "Пришлите фото вещей — начнём с оценки",
-    p: "Напишите в удобный мессенджер, перечислите вещи и примерную дату отъезда. Фото и видео прикрепите прямо в чате.",
+    p: "Напишите в удобный мессенджер, перечислите вещи и к какому сроку их нужно продать. Фото и видео прикрепите прямо в чате.",
     phone: "Телефон, Zalo и WhatsApp",
   },
   footer: {
-    about: "Помогаем экспатам в Дананге продать вещи перед переездом. Комиссия только с продажи.",
-    city: "Дананг, Вьетнам",
+    about: "Помогаем быстро продать ненужные вещи во Вьетнаме. Комиссия только с продажи.",
+    city: "Вьетнам",
     contacts: "Контакты",
     privacy: "Политика конфиденциальности",
     terms: "Условия сервиса",
@@ -154,24 +154,24 @@ type Dict = typeof ru;
 
 const en: Dict = {
   meta: {
-    title: "Sell&Go VIETNAM — sell your things before moving from Da Nang",
+    title: "Sell&Go VIETNAM — we help you sell your things fast in Vietnam",
     description:
-      "Send photos or a video of your things on Zalo or WhatsApp. We value them, find local buyers in Da Nang and agree the price with you. 25–30% fee only after the sale.",
+      "Send photos or a video of your things on Zalo or WhatsApp. We value them, find local buyers and agree the price with you. 15–30% fee only after the sale.",
   },
-  brandTag: "Selling things for people leaving Da Nang",
+  brandTag: "Selling unwanted things across Vietnam",
   nav: { how: "How it works", what: "What we sell", price: "Fee", faq: "FAQ", cta: "Get an estimate", menu: "Menu", close: "Close menu", main: "Main navigation", lang: "Site language" },
   hero: {
-    place: "Da Nang, Vietnam",
+    place: "Vietnam",
     h1a: "We sell your things.",
-    h1b: "You leave in peace.",
-    lede: "Send photos or a video of your things on Zalo or WhatsApp. We value them, find local buyers and agree the price with you. You focus on your move.",
+    h1b: "You get the money.",
+    lede: "Want to sell things you no longer need, fast? Moving out, need cash, or just decided to sell, but can’t find buyers? Send photos or a video on Zalo or WhatsApp. We value your things, find local buyers and agree the price with you.",
     points: [
       { t: "Estimate from photos", d: "No visits or meetings" },
       { t: "Local buyers", d: "We talk to them in Vietnamese" },
       { t: "Fee only on sale", d: "No sale, no payment" },
     ],
   },
-  cta: { zalo: "Message on Zalo", wa: "Message on WhatsApp", waDraft: "Hi! I’d like to get an estimate for items I want to sell in Da Nang. I’ll send photos or a video.", copy: "Copy the message for Zalo", copied: "Message copied", copyFail: "Couldn’t copy. Please select the text manually." },
+  cta: { zalo: "Message on Zalo", wa: "Message on WhatsApp", waDraft: "Hi! I’d like to get an estimate for items I want to sell. I’ll send photos or a video.", copy: "Copy the message for Zalo", copied: "Message copied", copyFail: "Couldn’t copy. Please select the text manually." },
   glance: {
     title: "At a glance",
     items: [
@@ -186,19 +186,19 @@ const en: Dict = {
     p: "You message us. We do the rest and keep you posted.",
     steps: [
       { t: "Send photos or a video", d: "Take pictures of your things and send them on Zalo or WhatsApp. One list for everything is fine." },
-      { t: "Get an estimate", d: "We check local prices and suggest a realistic price for selling in Da Nang." },
+      { t: "Get an estimate", d: "We check local prices and suggest a realistic selling price." },
       { t: "We find a buyer and agree the price with you", d: "We post listings on Vietnamese marketplaces, talk to buyers and pass their offers to you. You approve the price." },
-      { t: "Get paid after the sale", d: "Handover is arranged for each deal. Our 25–30% fee is taken from the sale amount." },
+      { t: "Get paid after the sale", d: "Handover is arranged for each deal. Our 15–30% fee is taken from the sale amount." },
     ],
     tag: "Your price",
     tagSub: "you approve it",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "We found a buyer"],
-    shareYou: "You get 70–75%",
-    shareFee: "Fee 25–30%",
+    shareYou: "You get 70–85%",
+    shareFee: "Fee 15–30%",
   },
   what: {
     eyebrow: "What we sell",
-    h2: "Everything that isn’t coming with you",
+    h2: "Everything you no longer need",
     p: "Not on the list? Send a photo and we’ll tell you if there’s a buyer for it.",
     items: [
       { t: "Motorbikes & scooters", d: "Honda, Yamaha, Vespa" },
@@ -213,7 +213,7 @@ const en: Dict = {
   },
   price: {
     eyebrow: "Fee",
-    big: "25–30%",
+    big: "15–30%",
     h2: "Pay only after the sale",
     list: ["Free estimate from photos or video", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
     noPrepay: "No prepayment, no buy-out, no warehouse storage.",
@@ -274,7 +274,7 @@ const en: Dict = {
     eyebrow: "FAQ",
     h2: "Frequently asked questions",
     items: [
-      { q: "How much does it cost?", a: "25–30% of the completed sale. We agree the exact rate before listing your things." },
+      { q: "How much does it cost?", a: "15–30% of the completed sale. We agree the exact rate before listing your things." },
       { q: "What if my things don’t sell?", a: "Then you pay nothing. There is no prepayment." },
       { q: "Who sets the final price?", a: "You do. We suggest a price based on the local market and pass on buyers’ offers, and you approve the deal." },
       { q: "Do I need to take my things anywhere?", a: "No, we don’t have a warehouse. Time and place of the handover are agreed for each deal." },
@@ -282,14 +282,14 @@ const en: Dict = {
     ],
   },
   final: {
-    eyebrow: "Leaving soon?",
+    eyebrow: "Want to sell your things?",
     h2: "Send us photos to get started",
-    p: "Message us on the app you prefer, list your things and your approximate departure date. Attach photos and videos right in the chat.",
+    p: "Message us on the app you prefer, list your things and when you need them sold. Attach photos and videos right in the chat.",
     phone: "Phone, Zalo and WhatsApp",
   },
   footer: {
-    about: "We help expats in Da Nang sell their things before moving. Fee only after the sale.",
-    city: "Da Nang, Vietnam",
+    about: "We help you sell unwanted things fast in Vietnam. Fee only after the sale.",
+    city: "Vietnam",
     contacts: "Contacts",
     privacy: "Privacy policy",
     terms: "Terms of service",
@@ -301,24 +301,24 @@ const en: Dict = {
 
 const vi: Dict = {
   meta: {
-    title: "Sell&Go VIETNAM — bán đồ trước khi chuyển đi khỏi Đà Nẵng",
+    title: "Sell&Go VIETNAM — giúp bạn bán đồ nhanh tại Việt Nam",
     description:
-      "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Chúng tôi định giá, tìm người mua tại Đà Nẵng và thống nhất giá với bạn. Phí 25–30% chỉ khi bán được.",
+      "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Chúng tôi định giá, tìm người mua và thống nhất giá với bạn. Phí 15–30% chỉ khi bán được.",
   },
-  brandTag: "Bán đồ cho người rời Đà Nẵng",
+  brandTag: "Bán đồ không dùng đến trên khắp Việt Nam",
   nav: { how: "Cách hoạt động", what: "Chúng tôi bán gì", price: "Phí dịch vụ", faq: "Hỏi đáp", cta: "Định giá đồ", menu: "Menu", close: "Đóng menu", main: "Điều hướng chính", lang: "Ngôn ngữ" },
   hero: {
-    place: "Đà Nẵng, Việt Nam",
+    place: "Việt Nam",
     h1a: "Chúng tôi bán đồ giúp bạn.",
-    h1b: "Bạn yên tâm lên đường.",
-    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Chúng tôi định giá, tìm người mua địa phương và thống nhất giá với bạn. Bạn chỉ cần lo việc chuyển nhà.",
+    h1b: "Bạn nhận tiền.",
+    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Muốn bán nhanh đồ không dùng đến? Sắp chuyển đi, cần tiền hoặc chỉ muốn bán đồ nhưng chưa tìm được người mua? Chúng tôi định giá, tìm người mua địa phương và thống nhất giá với bạn.",
     points: [
       { t: "Định giá qua ảnh", d: "Không cần gặp mặt" },
       { t: "Người mua địa phương", d: "Trao đổi bằng tiếng Việt" },
       { t: "Phí khi bán được", d: "Không bán được, không mất phí" },
     ],
   },
-  cta: { zalo: "Nhắn qua Zalo", wa: "Nhắn qua WhatsApp", waDraft: "Xin chào! Tôi muốn định giá đồ đạc để bán ở Đà Nẵng. Tôi sẽ gửi ảnh hoặc video ngay.", copy: "Sao chép tin nhắn cho Zalo", copied: "Đã sao chép", copyFail: "Không sao chép được. Hãy bôi đen và sao chép thủ công." },
+  cta: { zalo: "Nhắn qua Zalo", wa: "Nhắn qua WhatsApp", waDraft: "Xin chào! Tôi muốn định giá đồ đạc để bán. Tôi sẽ gửi ảnh hoặc video ngay.", copy: "Sao chép tin nhắn cho Zalo", copied: "Đã sao chép", copyFail: "Không sao chép được. Hãy bôi đen và sao chép thủ công." },
   glance: {
     title: "Tóm tắt dịch vụ",
     items: [
@@ -333,19 +333,19 @@ const vi: Dict = {
     p: "Bạn nhắn tin cho chúng tôi. Mọi việc còn lại chúng tôi lo và luôn cập nhật cho bạn.",
     steps: [
       { t: "Gửi ảnh hoặc video", d: "Chụp đồ đạc và gửi qua Zalo hoặc WhatsApp. Có thể gửi tất cả trong một danh sách." },
-      { t: "Nhận định giá", d: "Chúng tôi xem giá thị trường địa phương và đề xuất mức giá thực tế để bán ở Đà Nẵng." },
+      { t: "Nhận định giá", d: "Chúng tôi xem giá thị trường địa phương và đề xuất mức giá thực tế để bán." },
       { t: "Tìm người mua và thống nhất giá với bạn", d: "Chúng tôi đăng tin trên các trang mua bán Việt Nam, trao đổi với người mua và gửi lại các đề nghị. Bạn là người chốt giá." },
-      { t: "Nhận tiền sau khi bán", d: "Việc giao đồ được thỏa thuận theo từng giao dịch. Phí 25–30% được trừ từ số tiền bán." },
+      { t: "Nhận tiền sau khi bán", d: "Việc giao đồ được thỏa thuận theo từng giao dịch. Phí 15–30% được trừ từ số tiền bán." },
     ],
     tag: "Giá của bạn",
     tagSub: "bạn xác nhận",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "Đã có người mua"],
-    shareYou: "Bạn nhận 70–75%",
-    shareFee: "Phí 25–30%",
+    shareYou: "Bạn nhận 70–85%",
+    shareFee: "Phí 15–30%",
   },
   what: {
     eyebrow: "Chúng tôi bán gì",
-    h2: "Mọi thứ bạn không mang theo",
+    h2: "Mọi thứ bạn không còn cần",
     p: "Không thấy món đồ trong danh sách? Gửi ảnh, chúng tôi sẽ cho biết có người mua hay không.",
     items: [
       { t: "Xe máy và xe tay ga", d: "Honda, Yamaha, Vespa" },
@@ -360,7 +360,7 @@ const vi: Dict = {
   },
   price: {
     eyebrow: "Phí dịch vụ",
-    big: "25–30%",
+    big: "15–30%",
     h2: "Chỉ trả phí sau khi bán được",
     list: ["Định giá miễn phí qua ảnh hoặc video", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
     noPrepay: "Không trả trước, không thu mua lại, không lưu kho.",
@@ -421,7 +421,7 @@ const vi: Dict = {
     eyebrow: "Hỏi đáp",
     h2: "Câu hỏi thường gặp",
     items: [
-      { q: "Dịch vụ có giá bao nhiêu?", a: "25–30% giá trị giao dịch thành công. Mức phí cụ thể được thống nhất trước khi đăng tin." },
+      { q: "Dịch vụ có giá bao nhiêu?", a: "15–30% giá trị giao dịch thành công. Mức phí cụ thể được thống nhất trước khi đăng tin." },
       { q: "Nếu đồ không bán được thì sao?", a: "Khi đó bạn không phải trả gì. Không có khoản trả trước." },
       { q: "Ai quyết định giá cuối cùng?", a: "Là bạn. Chúng tôi đề xuất giá theo thị trường địa phương và chuyển các đề nghị của người mua, bạn là người chốt giao dịch." },
       { q: "Tôi có phải mang đồ đi đâu không?", a: "Không, chúng tôi không có kho. Thời gian và địa điểm giao đồ được thỏa thuận theo từng giao dịch." },
@@ -429,14 +429,14 @@ const vi: Dict = {
     ],
   },
   final: {
-    eyebrow: "Sắp rời đi?",
+    eyebrow: "Muốn bán đồ?",
     h2: "Gửi ảnh đồ đạc, chúng tôi bắt đầu định giá",
-    p: "Nhắn tin qua ứng dụng bạn thích, liệt kê đồ đạc và ngày dự kiến rời đi. Gửi ảnh và video ngay trong cuộc trò chuyện.",
+    p: "Nhắn tin qua ứng dụng bạn thích, liệt kê đồ đạc và thời hạn cần bán. Gửi ảnh và video ngay trong cuộc trò chuyện.",
     phone: "Điện thoại, Zalo và WhatsApp",
   },
   footer: {
-    about: "Chúng tôi giúp người nước ngoài ở Đà Nẵng bán đồ trước khi chuyển đi. Chỉ thu phí khi bán được.",
-    city: "Đà Nẵng, Việt Nam",
+    about: "Chúng tôi giúp bạn bán nhanh đồ không dùng đến tại Việt Nam. Chỉ thu phí khi bán được.",
+    city: "Việt Nam",
     contacts: "Liên hệ",
     privacy: "Chính sách bảo mật",
     terms: "Điều khoản dịch vụ",
