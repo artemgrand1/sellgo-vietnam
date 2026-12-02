@@ -7,7 +7,7 @@ type Props = { t: Dict; lang: Lang };
 export function Calculator({ t, lang }: Props) {
   // Сумма и ставка живут здесь и не сбрасываются при смене языка
   const [raw, setRaw] = useState("4000000");
-  const [rate, setRate] = useState<Rate>(15);
+  const [rate, setRate] = useState<Rate>(10);
   const [live, setLive] = useState("");
   const id = useId();
 
@@ -56,7 +56,7 @@ export function Calculator({ t, lang }: Props) {
 
       <fieldset className="calc__rate">
         <legend>{t.calc.rate}</legend>
-        {([15, 20, 25, 30] as const).map((r) => (
+        {([10, 12, 15] as const).map((r) => (
           <label key={r} className="calc__chip">
             <input type="radio" name={`${id}-rate`} value={r} checked={rate === r} onChange={() => setRate(r)} />
             <span>{r}%</span>

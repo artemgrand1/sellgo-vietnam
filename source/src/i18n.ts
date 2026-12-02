@@ -7,7 +7,7 @@ const ru = {
   meta: {
     title: "Sell&Go VIETNAM — поможем быстро продать ваши вещи во Вьетнаме",
     description:
-      "Пришлите фото или видео вещей в Zalo или WhatsApp. Мы оценим их, найдём местных покупателей и согласуем с вами цену. Комиссия от 15 до 30% только с продажи.",
+      "Пришлите фото или видео вещей в Zalo или WhatsApp. Мы оценим их, найдём местных покупателей и согласуем с вами цену. Комиссия от 10 до 15% только с продажи.",
   },
   brandTag: "Продажа ненужных вещей по всему Вьетнаму",
   nav: { how: "Как это работает", what: "Что продаём", price: "Комиссия", faq: "FAQ", cta: "Оценить вещи", menu: "Меню", close: "Закрыть меню", main: "Основная навигация", lang: "Язык сайта" },
@@ -15,10 +15,10 @@ const ru = {
     place: "Вьетнам",
     h1a: "Мы продаём ваши вещи.",
     h1b: "Вы получаете деньги.",
-    lede: "Хотите побыстрее продать ненужную вещь? Уезжаете, нужны деньги или просто решили продать вещи, но никак не можете найти покупателей? Пришлите фото или видео в Zalo или WhatsApp. Мы оценим вещи, найдём местных покупателей и согласуем с вами цену.",
+    lede: "Хотите побыстрее продать ненужную вещь? Уезжаете, нужны деньги или просто решили продать вещи, но никак не можете найти покупателей? Пришлите фото или видео в Zalo или WhatsApp. У нас уже есть готовая база покупателей, поэтому продаём быстро — обычно за 48 часов. Мы оценим вещи, предложим их нашим покупателям и согласуем с вами цену.",
     points: [
       { t: "Оценка по фото", d: "Без выезда и встреч" },
-      { t: "Местные покупатели", d: "Общаемся на вьетнамском" },
+      { t: "Готовая база покупателей", d: "Продаём обычно за 48 часов" },
       { t: "Комиссия с продажи", d: "Нет продажи — нет оплаты" },
     ],
   },
@@ -26,7 +26,7 @@ const ru = {
   glance: {
     title: "Коротко о сервисе",
     items: [
-      { n: "48 ч", t: "ориентир поиска покупателя", note: "Срок зависит от спроса, состояния вещи и цены." },
+      { n: "48 ч", t: "обычный срок продажи", note: "Срок зависит от спроса, состояния вещи и цены." },
       { n: "0 ₫", t: "предоплата", note: "Комиссию платите только после продажи." },
       { n: "1 чат", t: "для всего общения по продаже", note: "Переписку с покупателями берём на себя." },
     ],
@@ -39,13 +39,13 @@ const ru = {
       { t: "Отправьте фото или видео", d: "Снимите вещи и пришлите в Zalo или WhatsApp. Можно сразу всё одним списком." },
       { t: "Получите оценку", d: "Мы смотрим местные цены и предлагаем реальную стоимость для продажи." },
       { t: "Мы найдём покупателя и согласуем с вами цену", d: "Размещаем объявления на вьетнамских площадках, общаемся с покупателями и передаём вам предложения. Цену подтверждаете вы." },
-      { t: "Получите деньги после продажи", d: "Передачу вещи согласуем по сделке. Комиссия от 15 до 30% удерживается из суммы продажи." },
+      { t: "Получите деньги после продажи", d: "Передачу вещи согласуем по сделке. Комиссия от 10 до 15% удерживается из суммы продажи." },
     ],
     tag: "Ваша цена",
     tagSub: "подтверждаете вы",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "Покупатель нашёлся"],
     shareYou: "Вам 70–85%",
-    shareFee: "Комиссия 15–30%",
+    shareFee: "Комиссия 10–15%",
   },
   what: {
     eyebrow: "Что продаём",
@@ -64,7 +64,7 @@ const ru = {
   },
   price: {
     eyebrow: "Комиссия",
-    big: "15–30%",
+    big: "10–15%",
     h2: "Платите только после продажи",
     list: ["Оценка по фото или видео без оплаты", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
     noPrepay: "Без предоплаты, выкупа вещей и хранения на складе.",
@@ -126,11 +126,11 @@ const ru = {
     eyebrow: "FAQ",
     h2: "Частые вопросы",
     items: [
-      { q: "Сколько стоит услуга?", a: "От 15 до 30% от суммы состоявшейся продажи. Точный процент согласуем до размещения объявлений." },
+      { q: "Сколько стоит услуга?", a: "От 10 до 15% от суммы состоявшейся продажи. Точный процент согласуем до размещения объявлений." },
       { q: "Что если вещи не продадутся?", a: "Тогда вы ничего не платите. Предоплаты нет." },
       { q: "Кто определяет окончательную цену?", a: "Вы. Мы предлагаем цену по местному рынку и передаём предложения покупателей, а вы подтверждаете сделку." },
       { q: "Нужно ли куда-то везти вещи?", a: "Нет, склада у нас нет. Время и место передачи вещи согласуем по каждой сделке." },
-      { q: "Как быстро можно найти покупателя?", a: "Зависит от спроса, состояния вещи и цены. Ориентир для поиска покупателя — около 48 часов, но это не гарантия." },
+      { q: "Как быстро можно найти покупателя?", a: "Зависит от спроса, состояния вещи и цены. Благодаря готовой базе покупателей обычно продаём за 48 часов, но срок зависит от спроса, состояния вещи и цены." },
     ],
   },
   final: {
@@ -156,7 +156,7 @@ const en: Dict = {
   meta: {
     title: "Sell&Go VIETNAM — we help you sell your things fast in Vietnam",
     description:
-      "Send photos or a video of your things on Zalo or WhatsApp. We value them, find local buyers and agree the price with you. 15–30% fee only after the sale.",
+      "Send photos or a video of your things on Zalo or WhatsApp. We value them, find local buyers and agree the price with you. 10–15% fee only after the sale.",
   },
   brandTag: "Selling unwanted things across Vietnam",
   nav: { how: "How it works", what: "What we sell", price: "Fee", faq: "FAQ", cta: "Get an estimate", menu: "Menu", close: "Close menu", main: "Main navigation", lang: "Site language" },
@@ -164,10 +164,10 @@ const en: Dict = {
     place: "Vietnam",
     h1a: "We sell your things.",
     h1b: "You get the money.",
-    lede: "Want to sell things you no longer need, fast? Moving out, need cash, or just decided to sell, but can’t find buyers? Send photos or a video on Zalo or WhatsApp. We value your things, find local buyers and agree the price with you.",
+    lede: "Want to sell things you no longer need, fast? Moving out, need cash, or just decided to sell, but can’t find buyers? Send photos or a video on Zalo or WhatsApp. We already have a ready base of buyers, so we sell fast, usually within 48 hours. We value your things, offer them to our buyers and agree the price with you.",
     points: [
       { t: "Estimate from photos", d: "No visits or meetings" },
-      { t: "Local buyers", d: "We talk to them in Vietnamese" },
+      { t: "Ready buyer base", d: "Usually sold within 48 hours" },
       { t: "Fee only on sale", d: "No sale, no payment" },
     ],
   },
@@ -175,7 +175,7 @@ const en: Dict = {
   glance: {
     title: "At a glance",
     items: [
-      { n: "48 h", t: "typical time to find a buyer", note: "Timing depends on demand, condition and price." },
+      { n: "48 h", t: "typical time to sell", note: "Timing depends on demand, condition and price." },
       { n: "0 ₫", t: "upfront payment", note: "You pay the fee only after the sale." },
       { n: "1 chat", t: "for everything about the sale", note: "We handle the conversations with buyers." },
     ],
@@ -188,13 +188,13 @@ const en: Dict = {
       { t: "Send photos or a video", d: "Take pictures of your things and send them on Zalo or WhatsApp. One list for everything is fine." },
       { t: "Get an estimate", d: "We check local prices and suggest a realistic selling price." },
       { t: "We find a buyer and agree the price with you", d: "We post listings on Vietnamese marketplaces, talk to buyers and pass their offers to you. You approve the price." },
-      { t: "Get paid after the sale", d: "Handover is arranged for each deal. Our 15–30% fee is taken from the sale amount." },
+      { t: "Get paid after the sale", d: "Handover is arranged for each deal. Our 10–15% fee is taken from the sale amount." },
     ],
     tag: "Your price",
     tagSub: "you approve it",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "We found a buyer"],
     shareYou: "You get 70–85%",
-    shareFee: "Fee 15–30%",
+    shareFee: "Fee 10–15%",
   },
   what: {
     eyebrow: "What we sell",
@@ -213,7 +213,7 @@ const en: Dict = {
   },
   price: {
     eyebrow: "Fee",
-    big: "15–30%",
+    big: "10–15%",
     h2: "Pay only after the sale",
     list: ["Free estimate from photos or video", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
     noPrepay: "No prepayment, no buy-out, no warehouse storage.",
@@ -274,11 +274,11 @@ const en: Dict = {
     eyebrow: "FAQ",
     h2: "Frequently asked questions",
     items: [
-      { q: "How much does it cost?", a: "15–30% of the completed sale. We agree the exact rate before listing your things." },
+      { q: "How much does it cost?", a: "10–15% of the completed sale. We agree the exact rate before listing your things." },
       { q: "What if my things don’t sell?", a: "Then you pay nothing. There is no prepayment." },
       { q: "Who sets the final price?", a: "You do. We suggest a price based on the local market and pass on buyers’ offers, and you approve the deal." },
       { q: "Do I need to take my things anywhere?", a: "No, we don’t have a warehouse. Time and place of the handover are agreed for each deal." },
-      { q: "How fast can you find a buyer?", a: "It depends on demand, condition and price. Our guideline for finding a buyer is about 48 hours, but it isn’t a guarantee." },
+      { q: "How fast can you find a buyer?", a: "It depends on demand, condition and price. Thanks to our ready buyer base we usually sell within 48 hours, though timing depends on demand, condition and price." },
     ],
   },
   final: {
@@ -303,7 +303,7 @@ const vi: Dict = {
   meta: {
     title: "Sell&Go VIETNAM — giúp bạn bán đồ nhanh tại Việt Nam",
     description:
-      "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Chúng tôi định giá, tìm người mua và thống nhất giá với bạn. Phí 15–30% chỉ khi bán được.",
+      "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Chúng tôi định giá, tìm người mua và thống nhất giá với bạn. Phí 10–15% chỉ khi bán được.",
   },
   brandTag: "Bán đồ không dùng đến trên khắp Việt Nam",
   nav: { how: "Cách hoạt động", what: "Chúng tôi bán gì", price: "Phí dịch vụ", faq: "Hỏi đáp", cta: "Định giá đồ", menu: "Menu", close: "Đóng menu", main: "Điều hướng chính", lang: "Ngôn ngữ" },
@@ -311,10 +311,10 @@ const vi: Dict = {
     place: "Việt Nam",
     h1a: "Chúng tôi bán đồ giúp bạn.",
     h1b: "Bạn nhận tiền.",
-    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Muốn bán nhanh đồ không dùng đến? Sắp chuyển đi, cần tiền hoặc chỉ muốn bán đồ nhưng chưa tìm được người mua? Chúng tôi định giá, tìm người mua địa phương và thống nhất giá với bạn.",
+    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Muốn bán nhanh đồ không dùng đến? Sắp chuyển đi, cần tiền hoặc chỉ muốn bán đồ nhưng chưa tìm được người mua? Chúng tôi đã có sẵn tệp người mua, nên bán rất nhanh, thường trong 48 giờ. Chúng tôi định giá, giới thiệu đồ cho người mua của mình và thống nhất giá với bạn.",
     points: [
       { t: "Định giá qua ảnh", d: "Không cần gặp mặt" },
-      { t: "Người mua địa phương", d: "Trao đổi bằng tiếng Việt" },
+      { t: "Tệp người mua sẵn có", d: "Thường bán trong 48 giờ" },
       { t: "Phí khi bán được", d: "Không bán được, không mất phí" },
     ],
   },
@@ -322,7 +322,7 @@ const vi: Dict = {
   glance: {
     title: "Tóm tắt dịch vụ",
     items: [
-      { n: "48 giờ", t: "thời gian tham khảo để tìm người mua", note: "Thời gian phụ thuộc vào nhu cầu, tình trạng đồ và giá." },
+      { n: "48 giờ", t: "thời gian bán thông thường", note: "Thời gian phụ thuộc vào nhu cầu, tình trạng đồ và giá." },
       { n: "0 ₫", t: "trả trước", note: "Bạn chỉ trả phí sau khi bán được." },
       { n: "1 cuộc trò chuyện", t: "cho mọi việc liên quan đến bán đồ", note: "Chúng tôi lo việc trao đổi với người mua." },
     ],
@@ -335,13 +335,13 @@ const vi: Dict = {
       { t: "Gửi ảnh hoặc video", d: "Chụp đồ đạc và gửi qua Zalo hoặc WhatsApp. Có thể gửi tất cả trong một danh sách." },
       { t: "Nhận định giá", d: "Chúng tôi xem giá thị trường địa phương và đề xuất mức giá thực tế để bán." },
       { t: "Tìm người mua và thống nhất giá với bạn", d: "Chúng tôi đăng tin trên các trang mua bán Việt Nam, trao đổi với người mua và gửi lại các đề nghị. Bạn là người chốt giá." },
-      { t: "Nhận tiền sau khi bán", d: "Việc giao đồ được thỏa thuận theo từng giao dịch. Phí 15–30% được trừ từ số tiền bán." },
+      { t: "Nhận tiền sau khi bán", d: "Việc giao đồ được thỏa thuận theo từng giao dịch. Phí 10–15% được trừ từ số tiền bán." },
     ],
     tag: "Giá của bạn",
     tagSub: "bạn xác nhận",
     msgs: ["Còn hàng không ạ?", "Mình lấy nhé!", "Đã có người mua"],
     shareYou: "Bạn nhận 70–85%",
-    shareFee: "Phí 15–30%",
+    shareFee: "Phí 10–15%",
   },
   what: {
     eyebrow: "Chúng tôi bán gì",
@@ -360,7 +360,7 @@ const vi: Dict = {
   },
   price: {
     eyebrow: "Phí dịch vụ",
-    big: "15–30%",
+    big: "10–15%",
     h2: "Chỉ trả phí sau khi bán được",
     list: ["Định giá miễn phí qua ảnh hoặc video", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
     noPrepay: "Không trả trước, không thu mua lại, không lưu kho.",
@@ -421,11 +421,11 @@ const vi: Dict = {
     eyebrow: "Hỏi đáp",
     h2: "Câu hỏi thường gặp",
     items: [
-      { q: "Dịch vụ có giá bao nhiêu?", a: "15–30% giá trị giao dịch thành công. Mức phí cụ thể được thống nhất trước khi đăng tin." },
+      { q: "Dịch vụ có giá bao nhiêu?", a: "10–15% giá trị giao dịch thành công. Mức phí cụ thể được thống nhất trước khi đăng tin." },
       { q: "Nếu đồ không bán được thì sao?", a: "Khi đó bạn không phải trả gì. Không có khoản trả trước." },
       { q: "Ai quyết định giá cuối cùng?", a: "Là bạn. Chúng tôi đề xuất giá theo thị trường địa phương và chuyển các đề nghị của người mua, bạn là người chốt giao dịch." },
       { q: "Tôi có phải mang đồ đi đâu không?", a: "Không, chúng tôi không có kho. Thời gian và địa điểm giao đồ được thỏa thuận theo từng giao dịch." },
-      { q: "Tìm người mua nhanh đến mức nào?", a: "Phụ thuộc vào nhu cầu, tình trạng đồ và giá. Thời gian tham khảo để tìm người mua khoảng 48 giờ, nhưng đây không phải là cam kết." },
+      { q: "Tìm người mua nhanh đến mức nào?", a: "Phụ thuộc vào nhu cầu, tình trạng đồ và giá. Nhờ tệp người mua sẵn có, chúng tôi thường bán trong 48 giờ, nhưng thời gian còn tùy nhu cầu, tình trạng đồ và giá." },
     ],
   },
   final: {
