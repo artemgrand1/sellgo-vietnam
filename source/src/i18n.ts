@@ -15,7 +15,7 @@ const ru = {
     place: "Вьетнам",
     h1a: "Мы продаём ваши вещи.",
     h1b: "Вы получаете деньги.",
-    lede: "Хотите побыстрее продать ненужную вещь? Уезжаете, нужны деньги или просто решили продать вещи, но никак не можете найти покупателей? Пришлите фото или видео в Zalo или WhatsApp. У нас уже есть готовая база покупателей, поэтому продаём быстро — обычно за 48 часов. Мы оценим вещи, предложим их нашим покупателям и согласуем с вами цену.",
+    lede: "Хотите побыстрее продать ненужную вещь? Уезжаете, нужны деньги или просто решили продать вещи, но никак не можете найти покупателей? Пришлите фото или видео в Zalo или WhatsApp. **У нас уже есть готовая база покупателей, поэтому продаём быстро — обычно за 48 часов.** Мы оценим вещи, предложим их нашим покупателям и согласуем с вами цену.",
     points: [
       { t: "Оценка по фото", d: "Без выезда и встреч" },
       { t: "Готовая база покупателей", d: "Продаём обычно за 48 часов" },
@@ -164,7 +164,7 @@ const en: Dict = {
     place: "Vietnam",
     h1a: "We sell your things.",
     h1b: "You get the money.",
-    lede: "Want to sell things you no longer need, fast? Moving out, need cash, or just decided to sell, but can’t find buyers? Send photos or a video on Zalo or WhatsApp. We already have a ready base of buyers, so we sell fast, usually within 48 hours. We value your things, offer them to our buyers and agree the price with you.",
+    lede: "Want to sell things you no longer need, fast? Moving out, need cash, or just decided to sell, but can’t find buyers? Send photos or a video on Zalo or WhatsApp. **We already have a ready base of buyers, so we sell fast, usually within 48 hours.** We value your things, offer them to our buyers and agree the price with you.",
     points: [
       { t: "Estimate from photos", d: "No visits or meetings" },
       { t: "Ready buyer base", d: "Usually sold within 48 hours" },
@@ -311,7 +311,7 @@ const vi: Dict = {
     place: "Việt Nam",
     h1a: "Chúng tôi bán đồ giúp bạn.",
     h1b: "Bạn nhận tiền.",
-    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Muốn bán nhanh đồ không dùng đến? Sắp chuyển đi, cần tiền hoặc chỉ muốn bán đồ nhưng chưa tìm được người mua? Chúng tôi đã có sẵn tệp người mua, nên bán rất nhanh, thường trong 48 giờ. Chúng tôi định giá, giới thiệu đồ cho người mua của mình và thống nhất giá với bạn.",
+    lede: "Gửi ảnh hoặc video đồ đạc qua Zalo hoặc WhatsApp. Muốn bán nhanh đồ không dùng đến? Sắp chuyển đi, cần tiền hoặc chỉ muốn bán đồ nhưng chưa tìm được người mua? **Chúng tôi đã có sẵn tệp người mua, nên bán rất nhanh, thường trong 48 giờ.** Chúng tôi định giá, giới thiệu đồ cho người mua của mình và thống nhất giá với bạn.",
     points: [
       { t: "Định giá qua ảnh", d: "Không cần gặp mặt" },
       { t: "Tệp người mua sẵn có", d: "Thường bán trong 48 giờ" },

@@ -135,6 +135,7 @@ button { font: inherit; color: inherit; }
 .hero__l1, .hero__l2 { display: block; }
 .hero__l2 { margin-top: .12em; }
 .hero__l2 > span { display: inline; color: #fff; background: var(--ocean); padding: 0.02em 0.22em 0.08em; border-radius: 0.22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; line-height: 1.22; }
+.hero__lede strong { color: var(--ink); font-weight: 700; }
 .hero__lede { margin-top: 22px; max-width: 36rem; color: var(--muted); font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); }
 .hero__btns { margin-top: 28px; max-width: 560px; }
 .hero__points { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }

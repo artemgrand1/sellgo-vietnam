@@ -160,7 +160,7 @@ function Hero({ t }: TP) {
             <span className="hero__l1" data-anim="hero-text">{t.hero.h1a}</span>
             <span className="hero__l2" data-anim="hero-text"><span>{t.hero.h1b}</span></span>
           </h1>
-          <p className="hero__lede" data-anim="hero-text">{t.hero.lede}</p>
+          <p className="hero__lede" data-anim="hero-text">{t.hero.lede.split("**").map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}</p>
           <div data-anim="hero-text"><MessengerButtons t={t} className="hero__btns" /></div>
           <ul className="hero__points" data-anim="hero-text">
             {t.hero.points.map((p, i) => {
