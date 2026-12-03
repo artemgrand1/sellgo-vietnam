@@ -56,7 +56,7 @@ export function Calculator({ t, lang }: Props) {
 
       <fieldset className="calc__rate">
         <legend>{t.calc.rate}</legend>
-        {([10, 12, 15] as const).map((r) => (
+        {([5, 10, 15] as const).map((r) => (
           <label key={r} className="calc__chip">
             <input type="radio" name={`${id}-rate`} value={r} checked={rate === r} onChange={() => setRate(r)} />
             <span>{r}%</span>

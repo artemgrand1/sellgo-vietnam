@@ -37,7 +37,7 @@ const ru = {
     p: "Вы пишете нам в мессенджер. Всё остальное мы делаем сами и держим вас в курсе.",
     steps: [
       { t: "Отправьте фото или видео", d: "Снимите вещи и пришлите в Zalo или WhatsApp. Можно сразу всё одним списком." },
-      { t: "Получите сумму выкупа", d: "Смотрим местные цены и называем, за сколько выкупим вещь. Оценка бесплатная." },
+      { t: "Получите честную оценку", d: "Сначала смотрим, за сколько такие вещи реально покупают на вьетнамских площадках, и называем адекватную сумму. Оценка бесплатная." },
       { t: "Согласны — заберём сами", d: "Договариваемся о времени и приезжаем за вещью. Никуда везти не нужно." },
       { t: "Получите деньги сразу", d: "Платим при передаче вещи, наличными или переводом." },
     ],
@@ -50,7 +50,7 @@ const ru = {
   what: {
     eyebrow: "Что выкупаем",
     h2: "Всё, что вам больше не нужно",
-    p: "Если вещи нет в списке, пришлите фото. Скажем, выкупим ли её.",
+    p: "Работаем с вещами от 3 млн ₫. Если вещи нет в списке, пришлите фото. Скажем, выкупим ли её.",
     items: [
       { t: "Байки и скутеры", d: "Honda, Yamaha, Vespa" },
       { t: "Мебель", d: "Диваны, столы, кровати, шкафы" },
@@ -64,9 +64,9 @@ const ru = {
   },
   price: {
     eyebrow: "Хотите дороже?",
-    big: "10–15%",
+    big: "5–15%",
     h2: "Или продадим за вас по лучшей цене",
-    list: ["Оценка по фото или видео без оплаты", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
+    list: ["Честная оценка по реальным рыночным ценам", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
     noPrepay: "Если не спешите, выставим вещь на вьетнамских площадках и продадим дороже. Платите только после продажи, без предоплаты и хранения на складе.",
   },
   calc: {
@@ -127,8 +127,10 @@ const ru = {
     h2: "Частые вопросы",
     items: [
       { q: "Как работает выкуп?", a: "Пришлите фото, мы оценим вещь и назовём сумму. Согласны — договариваемся о времени, забираем вещь и сразу платим. Оценка бесплатная и ни к чему не обязывает." },
-      { q: "Сколько вы платите за вещь?", a: "Сумму выкупа называем после оценки по местным ценам, она зависит от модели, состояния и спроса. Если хотите получить больше, можем продать вещь за вас с комиссией 10–15%." },
-      { q: "Что если сумма выкупа не подходит?", a: "Ничего страшного: вы ничего не платите. Можем предложить продать вещь за вас на вьетнамских площадках с комиссией 10–15% только после продажи." },
+      { q: "Сколько вы платите за вещь?", a: "Сумму выкупа называем после оценки по местным ценам, она зависит от модели, состояния и спроса. Если хотите получить больше, можем продать вещь за вас с комиссией 5–15%." },
+      { q: "Что если сумма выкупа не подходит?", a: "Ничего страшного: вы ничего не платите. Можем предложить продать вещь за вас на вьетнамских площадках с комиссией 5–15% только после продажи." },
+      { q: "Почему ваша оценка ниже, чем я ожидал?", a: "Многие ставят цену, не глядя на рынок: «купил за 30 млн, значит, продам за 30 млн». Но покупатели смотрят на цены похожих вещей сейчас. Поэтому мы сначала проверяем, за сколько такие вещи реально продаются на вьетнамских площадках, и честно говорим, за сколько вашу вещь купят. Так продажа не затягивается на месяцы." },
+      { q: "Какие вещи вы берёте?", a: "Вещи от 3 млн ₫: байки, технику, мебель, электронику. Несколько вещей из одной квартиры можно объединить." },
       { q: "Нужно ли куда-то везти вещи?", a: "Нет. Время и место согласуем, вещь заберём сами." },
       { q: "Как быстро вы выкупаете?", a: "Обычно в течение 24 часов после того, как вы согласились на сумму. Срок зависит от вещи и того, где она находится." },
     ],
@@ -140,7 +142,7 @@ const ru = {
     phone: "Телефон, Zalo и WhatsApp",
   },
   footer: {
-    about: "Выкупаем байки, технику, мебель и другие вещи по всему Вьетнаму. Или продаём за вас с комиссией 10–15%.",
+    about: "Выкупаем байки, технику, мебель и другие вещи по всему Вьетнаму. Или продаём за вас с комиссией 5–15%.",
     city: "Вьетнам",
     contacts: "Контакты",
     privacy: "Политика конфиденциальности",
@@ -186,7 +188,7 @@ const en: Dict = {
     p: "You message us. We do the rest and keep you posted.",
     steps: [
       { t: "Send photos or a video", d: "Take pictures of your things and send them on Zalo or WhatsApp. One list for everything is fine." },
-      { t: "Get a buyout offer", d: "We check local prices and tell you how much we’ll pay. The estimate is free." },
+      { t: "Get an honest estimate", d: "First we check what similar items actually sell for on Vietnamese marketplaces, then name a realistic price. The estimate is free." },
       { t: "Agree, and we pick it up", d: "We agree a time and come for the item. You don’t need to take it anywhere." },
       { t: "Get paid right away", d: "We pay at handover, in cash or by bank transfer." },
     ],
@@ -199,7 +201,7 @@ const en: Dict = {
   what: {
     eyebrow: "What we buy",
     h2: "Everything you no longer need",
-    p: "Not on the list? Send a photo and we’ll tell you if we can buy it.",
+    p: "We work with items worth 3M ₫ or more. Not on the list? Send a photo and we’ll tell you if we can buy it.",
     items: [
       { t: "Motorbikes & scooters", d: "Honda, Yamaha, Vespa" },
       { t: "Furniture", d: "Sofas, tables, beds, wardrobes" },
@@ -213,9 +215,9 @@ const en: Dict = {
   },
   price: {
     eyebrow: "Want more?",
-    big: "10–15%",
+    big: "5–15%",
     h2: "Or we sell it for you at a better price",
-    list: ["Free estimate from photos or video", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
+    list: ["Honest estimate based on real market prices", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
     noPrepay: "If you’re not in a hurry, we list your item on Vietnamese marketplaces and sell it for more. You pay only after the sale, no prepayment, no warehouse storage.",
   },
   calc: {
@@ -275,8 +277,10 @@ const en: Dict = {
     h2: "Frequently asked questions",
     items: [
       { q: "How does the buyout work?", a: "Send photos, we value the item and make an offer. If you agree, we set a time, pick it up and pay right away. The estimate is free and non-binding." },
-      { q: "How much do you pay?", a: "We name the buyout price after valuing the item at local prices; it depends on the model, condition and demand. If you want more, we can sell it for you for a 10–15% fee." },
-      { q: "What if the offer doesn’t suit me?", a: "No problem, you pay nothing. We can offer to sell the item for you on Vietnamese marketplaces for a 10–15% fee, paid only after the sale." },
+      { q: "How much do you pay?", a: "We name the buyout price after valuing the item at local prices; it depends on the model, condition and demand. If you want more, we can sell it for you for a 5–15% fee." },
+      { q: "What if the offer doesn’t suit me?", a: "No problem, you pay nothing. We can offer to sell the item for you on Vietnamese marketplaces for a 5–15% fee, paid only after the sale." },
+      { q: "Why is your estimate lower than I expected?", a: "Many people set a price without checking the market: “I paid 30M, so I’ll sell for 30M.” Buyers compare with similar items for sale today. So we first check what such items really sell for on Vietnamese marketplaces and tell you honestly what yours will sell for. That way the sale doesn’t drag on for months." },
+      { q: "What items do you take?", a: "Items worth 3M ₫ or more: motorbikes, appliances, furniture, electronics. Several items from one apartment can be combined." },
       { q: "Do I need to take my things anywhere?", a: "No. We agree the time and place and pick the item up ourselves." },
       { q: "How fast do you buy?", a: "Usually within 24 hours after you accept the offer. Timing depends on the item and where it is." },
     ],
@@ -288,7 +292,7 @@ const en: Dict = {
     phone: "Phone, Zalo and WhatsApp",
   },
   footer: {
-    about: "We buy bikes, electronics, furniture and other things across Vietnam. Or we sell them for you for a 10–15% fee.",
+    about: "We buy bikes, electronics, furniture and other things across Vietnam. Or we sell them for you for a 5–15% fee.",
     city: "Vietnam",
     contacts: "Contacts",
     privacy: "Privacy policy",
@@ -333,7 +337,7 @@ const vi: Dict = {
     p: "Bạn nhắn tin cho chúng tôi. Mọi việc còn lại chúng tôi lo và luôn cập nhật cho bạn.",
     steps: [
       { t: "Gửi ảnh hoặc video", d: "Chụp đồ và gửi qua Zalo hoặc WhatsApp. Có thể gửi cả danh sách một lần." },
-      { t: "Nhận báo giá thu mua", d: "Chúng tôi xem giá địa phương và báo giá thu mua. Định giá miễn phí." },
+      { t: "Nhận định giá trung thực", d: "Trước tiên chúng tôi xem đồ tương tự thực tế bán được bao nhiêu trên các trang mua bán Việt Nam, rồi báo mức giá hợp lý. Định giá miễn phí." },
       { t: "Đồng ý, chúng tôi đến lấy", d: "Hẹn thời gian và đến lấy đồ. Bạn không cần mang đi đâu." },
       { t: "Nhận tiền ngay", d: "Trả tiền khi giao đồ, tiền mặt hoặc chuyển khoản." },
     ],
@@ -346,7 +350,7 @@ const vi: Dict = {
   what: {
     eyebrow: "Chúng tôi thu mua gì",
     h2: "Mọi thứ bạn không còn cần",
-    p: "Không thấy món đồ trong danh sách? Gửi ảnh, chúng tôi sẽ cho biết có thu mua được không.",
+    p: "Chúng tôi nhận đồ có giá trị từ 3 triệu ₫. Không thấy món đồ trong danh sách? Gửi ảnh, chúng tôi sẽ cho biết có thu mua được không.",
     items: [
       { t: "Xe máy và xe tay ga", d: "Honda, Yamaha, Vespa" },
       { t: "Nội thất", d: "Sofa, bàn, giường, tủ" },
@@ -360,9 +364,9 @@ const vi: Dict = {
   },
   price: {
     eyebrow: "Muốn giá cao hơn?",
-    big: "10–15%",
+    big: "5–15%",
     h2: "Hoặc chúng tôi bán giúp bạn với giá tốt hơn",
-    list: ["Định giá miễn phí qua ảnh hoặc video", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
+    list: ["Định giá trung thực theo giá thị trường thực tế", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
     noPrepay: "Nếu không vội, chúng tôi đăng bán trên các trang mua bán Việt Nam để bán được giá cao hơn. Chỉ trả phí sau khi bán, không trả trước, không lưu kho.",
   },
   calc: {
@@ -422,8 +426,10 @@ const vi: Dict = {
     h2: "Câu hỏi thường gặp",
     items: [
       { q: "Thu mua hoạt động thế nào?", a: "Gửi ảnh, chúng tôi định giá và báo giá. Đồng ý thì hẹn thời gian, đến lấy đồ và trả tiền ngay. Định giá miễn phí, không ràng buộc." },
-      { q: "Các bạn trả bao nhiêu?", a: "Giá thu mua được báo sau khi định giá theo giá địa phương, tùy mẫu, tình trạng và nhu cầu. Nếu muốn nhận nhiều hơn, chúng tôi có thể bán giúp với phí 10–15%." },
-      { q: "Nếu giá thu mua không phù hợp thì sao?", a: "Không sao, bạn không mất gì. Chúng tôi có thể bán giúp trên các trang mua bán Việt Nam với phí 10–15%, chỉ trả sau khi bán." },
+      { q: "Các bạn trả bao nhiêu?", a: "Giá thu mua được báo sau khi định giá theo giá địa phương, tùy mẫu, tình trạng và nhu cầu. Nếu muốn nhận nhiều hơn, chúng tôi có thể bán giúp với phí 5–15%." },
+      { q: "Nếu giá thu mua không phù hợp thì sao?", a: "Không sao, bạn không mất gì. Chúng tôi có thể bán giúp trên các trang mua bán Việt Nam với phí 5–15%, chỉ trả sau khi bán." },
+      { q: "Vì sao giá định giá thấp hơn tôi nghĩ?", a: "Nhiều người đặt giá mà không xem thị trường: “mua 30 triệu thì bán 30 triệu”. Nhưng người mua so sánh với đồ tương tự đang bán hiện nay. Vì vậy chúng tôi xem trước đồ tương tự thực tế bán được bao nhiêu trên các trang mua bán Việt Nam và nói thật đồ của bạn bán được bao nhiêu. Nhờ vậy việc bán không kéo dài hàng tháng." },
+      { q: "Các bạn nhận những món đồ nào?", a: "Đồ có giá trị từ 3 triệu ₫: xe máy, đồ gia dụng, nội thất, đồ điện tử. Có thể gộp nhiều món trong cùng một căn hộ." },
       { q: "Tôi có phải mang đồ đi đâu không?", a: "Không. Hẹn thời gian và địa điểm, chúng tôi tự đến lấy." },
       { q: "Thu mua nhanh đến mức nào?", a: "Thường trong 24 giờ sau khi bạn đồng ý giá. Thời gian tùy món đồ và vị trí." },
     ],
@@ -435,7 +441,7 @@ const vi: Dict = {
     phone: "Điện thoại, Zalo và WhatsApp",
   },
   footer: {
-    about: "Thu mua xe máy, đồ điện tử, nội thất và đồ khác trên khắp Việt Nam. Hoặc bán giúp bạn với phí 10–15%.",
+    about: "Thu mua xe máy, đồ điện tử, nội thất và đồ khác trên khắp Việt Nam. Hoặc bán giúp bạn với phí 5–15%.",
     city: "Việt Nam",
     contacts: "Liên hệ",
     privacy: "Chính sách bảo mật",
