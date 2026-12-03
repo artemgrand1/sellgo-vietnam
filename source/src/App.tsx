@@ -3,7 +3,7 @@ import { CONFIG } from "./config";
 import { useLang } from "./useLang";
 import { LANGS, type Dict, type Lang } from "./i18n";
 import { Pic } from "./components/Pic";
-import { Arrow, Camera, Chat, Check, CloseIcon, Coins, MenuIcon, Pin, Plus, WaIcon, ZaloIcon } from "./components/Icons";
+import { Arrow, Chat, Check, CloseIcon, Coins, MenuIcon, Pin, Plus, WaIcon, ZaloIcon } from "./components/Icons";
 import { Calculator } from "./components/Calculator";
 import { useAnimations } from "./anim";
 
@@ -150,7 +150,7 @@ function Header({ t, lang, setLang }: TP & { setLang: (l: Lang) => void }) {
 /* ---------- 2. Первый экран ---------- */
 
 function Hero({ t }: TP) {
-  const icons = [Camera, Chat, Coins];
+  const icons = [Chat, Pin, Coins];
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
       <div className="hero__grid wrap">
@@ -160,6 +160,7 @@ function Hero({ t }: TP) {
             <span className="hero__l1" data-anim="hero-text">{t.hero.h1a}</span>
             <span className="hero__l2" data-anim="hero-text"><span>{t.hero.h1b}</span></span>
           </h1>
+          <p className="hero__edge" data-anim="hero-text">{t.hero.edge}</p>
           <p className="hero__lede" data-anim="hero-text">{t.hero.lede.split("**").map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}</p>
           <div data-anim="hero-text"><MessengerButtons t={t} className="hero__btns" /></div>
           <ul className="hero__points" data-anim="hero-text">

@@ -135,6 +135,9 @@ button { font: inherit; color: inherit; }
 .hero__l1, .hero__l2 { display: block; }
 .hero__l2 { margin-top: .12em; }
 .hero__l2 > span { display: inline; color: #fff; background: var(--ocean); padding: 0.02em 0.22em 0.08em; border-radius: 0.22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; line-height: 1.22; }
+.hero__edge { margin-top: 22px; max-width: 36rem; display: flex; gap: 10px; align-items: flex-start; background: var(--gold-soft); border: 1px solid var(--gold); border-radius: 16px; padding: 12px 16px; color: var(--ink); font-family: var(--f-head); font-weight: 700; font-size: clamp(1rem, .95rem + .3vw, 1.15rem); line-height: 1.35; }
+.hero__edge::before { content: "★"; color: var(--gold); flex: none; }
+.hero__edge + .hero__lede { margin-top: 16px; }
 .hero__lede strong { color: var(--ink); font-weight: 700; }
 .hero__lede { margin-top: 22px; max-width: 36rem; color: var(--muted); font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); }
 .hero__btns { margin-top: 28px; max-width: 560px; }
@@ -175,6 +178,7 @@ button { font: inherit; color: inherit; }
   [data-anim="hero-text"]:nth-child(2) { animation-delay: .08s; }
   .hero__title .hero__l1 { animation-delay: .08s; }
   .hero__title .hero__l2 { animation-delay: .16s; }
+  .hero__edge { animation-delay: .2s; }
   .hero__lede { animation-delay: .24s; }
   .hero__text > div[data-anim] { animation-delay: .32s; }
   .hero__points { animation-delay: .4s; }

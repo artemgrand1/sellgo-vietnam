@@ -15,9 +15,10 @@ const ru = {
     place: "Вьетнам",
     h1a: "Выкупим ваши вещи.",
     h1b: "Деньги сразу.",
+    edge: "Наше главное преимущество — своя база покупателей-вьетнамцев. Поэтому продаём и выкупаем так быстро.",
     lede: "Уезжаете, нужны деньги срочно или просто надоело ждать покупателей? Пришлите фото байка, техники, мебели или других вещей в Zalo или WhatsApp. **Оценим по местным ценам и назовём сумму выкупа. Согласны — заберём сами и сразу отдадим деньги, обычно в течение 24 часов.** Без объявлений, торга и ожидания.",
     points: [
-      { t: "Оценка по фото", d: "Без выезда и встреч" },
+      { t: "База покупателей", d: "Вьетнамцы, готовые купить" },
       { t: "Заберём сами", d: "Не нужно никуда везти" },
       { t: "Деньги сразу", d: "Обычно в течение 24 часов" },
     ],
@@ -37,7 +38,7 @@ const ru = {
     p: "Вы пишете нам в мессенджер. Всё остальное мы делаем сами и держим вас в курсе.",
     steps: [
       { t: "Отправьте фото или видео", d: "Снимите вещи и пришлите в Zalo или WhatsApp. Можно сразу всё одним списком." },
-      { t: "Получите честную оценку", d: "Сначала смотрим, за сколько такие вещи реально покупают на вьетнамских площадках, и называем адекватную сумму. Оценка бесплатная." },
+      { t: "Получите честную оценку", d: "Сначала смотрим, за сколько такие вещи реально покупают на вьетнамских площадках, и предварительно обсуждаем с вами цену по рынку. Оценка бесплатная." },
       { t: "Согласны — заберём сами", d: "Договариваемся о времени и приезжаем за вещью. Никуда везти не нужно." },
       { t: "Получите деньги сразу", d: "Платим при передаче вещи, наличными или переводом." },
     ],
@@ -66,7 +67,7 @@ const ru = {
     eyebrow: "Хотите дороже?",
     big: "5–15%",
     h2: "Или продадим за вас по лучшей цене",
-    list: ["Честная оценка по реальным рыночным ценам", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
+    list: ["Своя база покупателей-вьетнамцев", "Честная оценка по реальным рыночным ценам", "Объявления на вьетнамских площадках", "Переписка и звонки с покупателями", "Согласование цены и передачи вещи", "Не продали — вы ничего не платите"],
     noPrepay: "Если не спешите, выставим вещь на вьетнамских площадках и продадим дороже. Платите только после продажи, без предоплаты и хранения на складе.",
   },
   calc: {
@@ -132,7 +133,7 @@ const ru = {
       { q: "Почему ваша оценка ниже, чем я ожидал?", a: "Многие ставят цену, не глядя на рынок: «купил за 30 млн, значит, продам за 30 млн». Но покупатели смотрят на цены похожих вещей сейчас. Поэтому мы сначала проверяем, за сколько такие вещи реально продаются на вьетнамских площадках, и честно говорим, за сколько вашу вещь купят. Так продажа не затягивается на месяцы." },
       { q: "Какие вещи вы берёте?", a: "Вещи от 3 млн ₫: байки, технику, мебель, электронику. Несколько вещей из одной квартиры можно объединить." },
       { q: "Нужно ли куда-то везти вещи?", a: "Нет. Время и место согласуем, вещь заберём сами." },
-      { q: "Как быстро вы выкупаете?", a: "Обычно в течение 24 часов после того, как вы согласились на сумму. Срок зависит от вещи и того, где она находится." },
+      { q: "Как быстро вы выкупаете?", a: "Обычно в течение 24 часов после того, как вы согласились на сумму. Так быстро, потому что у нас своя база покупателей-вьетнамцев. Срок зависит от вещи и того, где она находится." },
     ],
   },
   final: {
@@ -166,9 +167,10 @@ const en: Dict = {
     place: "Vietnam",
     h1a: "We buy your things.",
     h1b: "Cash right away.",
+    edge: "Our main advantage is our own base of Vietnamese buyers. That’s why we sell and buy out so fast.",
     lede: "Leaving, need cash fast, or just tired of waiting for buyers? Send photos of your bike, electronics, furniture or anything else on Zalo or WhatsApp. **We value it at local prices and make a buyout offer. Agree, and we pick it up and pay right away, usually within 24 hours.** No listings, no haggling, no waiting.",
     points: [
-      { t: "Estimate from photos", d: "No visits or meetings" },
+      { t: "Ready buyer base", d: "Vietnamese buyers ready to buy" },
       { t: "We pick it up", d: "No need to take it anywhere" },
       { t: "Cash right away", d: "Usually within 24 hours" },
     ],
@@ -188,7 +190,7 @@ const en: Dict = {
     p: "You message us. We do the rest and keep you posted.",
     steps: [
       { t: "Send photos or a video", d: "Take pictures of your things and send them on Zalo or WhatsApp. One list for everything is fine." },
-      { t: "Get an honest estimate", d: "First we check what similar items actually sell for on Vietnamese marketplaces, then name a realistic price. The estimate is free." },
+      { t: "Get an honest estimate", d: "First we check what similar items actually sell for on Vietnamese marketplaces, then agree a realistic market price with you up front. The estimate is free." },
       { t: "Agree, and we pick it up", d: "We agree a time and come for the item. You don’t need to take it anywhere." },
       { t: "Get paid right away", d: "We pay at handover, in cash or by bank transfer." },
     ],
@@ -217,7 +219,7 @@ const en: Dict = {
     eyebrow: "Want more?",
     big: "5–15%",
     h2: "Or we sell it for you at a better price",
-    list: ["Honest estimate based on real market prices", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
+    list: ["Our own base of Vietnamese buyers", "Honest estimate based on real market prices", "Listings on Vietnamese marketplaces", "All chats and calls with buyers", "Agreeing the price and the handover", "Not sold? You pay nothing"],
     noPrepay: "If you’re not in a hurry, we list your item on Vietnamese marketplaces and sell it for more. You pay only after the sale, no prepayment, no warehouse storage.",
   },
   calc: {
@@ -282,7 +284,7 @@ const en: Dict = {
       { q: "Why is your estimate lower than I expected?", a: "Many people set a price without checking the market: “I paid 30M, so I’ll sell for 30M.” Buyers compare with similar items for sale today. So we first check what such items really sell for on Vietnamese marketplaces and tell you honestly what yours will sell for. That way the sale doesn’t drag on for months." },
       { q: "What items do you take?", a: "Items worth 3M ₫ or more: motorbikes, appliances, furniture, electronics. Several items from one apartment can be combined." },
       { q: "Do I need to take my things anywhere?", a: "No. We agree the time and place and pick the item up ourselves." },
-      { q: "How fast do you buy?", a: "Usually within 24 hours after you accept the offer. Timing depends on the item and where it is." },
+      { q: "How fast do you buy?", a: "Usually within 24 hours after you accept the offer. It’s fast because we have our own base of Vietnamese buyers. Timing depends on the item and where it is." },
     ],
   },
   final: {
@@ -315,9 +317,10 @@ const vi: Dict = {
     place: "Việt Nam",
     h1a: "Chúng tôi thu mua đồ của bạn.",
     h1b: "Trả tiền ngay.",
+    edge: "Lợi thế lớn nhất của chúng tôi là sẵn có tệp người mua Việt Nam. Vì vậy chúng tôi bán và thu mua rất nhanh.",
     lede: "Sắp chuyển đi, cần tiền gấp hoặc chờ người mua quá lâu? Gửi ảnh xe máy, đồ điện tử, nội thất hoặc đồ khác qua Zalo hoặc WhatsApp. **Chúng tôi định giá theo giá địa phương và báo giá thu mua. Đồng ý là chúng tôi đến lấy và trả tiền ngay, thường trong 24 giờ.** Không cần đăng tin, mặc cả hay chờ đợi.",
     points: [
-      { t: "Định giá qua ảnh", d: "Không cần gặp mặt" },
+      { t: "Sẵn tệp người mua", d: "Người Việt sẵn sàng mua" },
       { t: "Đến tận nơi lấy", d: "Bạn không cần mang đi đâu" },
       { t: "Trả tiền ngay", d: "Thường trong 24 giờ" },
     ],
@@ -337,7 +340,7 @@ const vi: Dict = {
     p: "Bạn nhắn tin cho chúng tôi. Mọi việc còn lại chúng tôi lo và luôn cập nhật cho bạn.",
     steps: [
       { t: "Gửi ảnh hoặc video", d: "Chụp đồ và gửi qua Zalo hoặc WhatsApp. Có thể gửi cả danh sách một lần." },
-      { t: "Nhận định giá trung thực", d: "Trước tiên chúng tôi xem đồ tương tự thực tế bán được bao nhiêu trên các trang mua bán Việt Nam, rồi báo mức giá hợp lý. Định giá miễn phí." },
+      { t: "Nhận định giá trung thực", d: "Trước tiên chúng tôi xem đồ tương tự thực tế bán được bao nhiêu trên các trang mua bán Việt Nam, rồi trao đổi trước với bạn mức giá theo thị trường. Định giá miễn phí." },
       { t: "Đồng ý, chúng tôi đến lấy", d: "Hẹn thời gian và đến lấy đồ. Bạn không cần mang đi đâu." },
       { t: "Nhận tiền ngay", d: "Trả tiền khi giao đồ, tiền mặt hoặc chuyển khoản." },
     ],
@@ -366,7 +369,7 @@ const vi: Dict = {
     eyebrow: "Muốn giá cao hơn?",
     big: "5–15%",
     h2: "Hoặc chúng tôi bán giúp bạn với giá tốt hơn",
-    list: ["Định giá trung thực theo giá thị trường thực tế", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
+    list: ["Sẵn tệp người mua Việt Nam", "Định giá trung thực theo giá thị trường thực tế", "Đăng tin trên các trang mua bán Việt Nam", "Nhắn tin và gọi điện với người mua", "Thống nhất giá và việc giao đồ", "Không bán được, bạn không phải trả gì"],
     noPrepay: "Nếu không vội, chúng tôi đăng bán trên các trang mua bán Việt Nam để bán được giá cao hơn. Chỉ trả phí sau khi bán, không trả trước, không lưu kho.",
   },
   calc: {
@@ -431,7 +434,7 @@ const vi: Dict = {
       { q: "Vì sao giá định giá thấp hơn tôi nghĩ?", a: "Nhiều người đặt giá mà không xem thị trường: “mua 30 triệu thì bán 30 triệu”. Nhưng người mua so sánh với đồ tương tự đang bán hiện nay. Vì vậy chúng tôi xem trước đồ tương tự thực tế bán được bao nhiêu trên các trang mua bán Việt Nam và nói thật đồ của bạn bán được bao nhiêu. Nhờ vậy việc bán không kéo dài hàng tháng." },
       { q: "Các bạn nhận những món đồ nào?", a: "Đồ có giá trị từ 3 triệu ₫: xe máy, đồ gia dụng, nội thất, đồ điện tử. Có thể gộp nhiều món trong cùng một căn hộ." },
       { q: "Tôi có phải mang đồ đi đâu không?", a: "Không. Hẹn thời gian và địa điểm, chúng tôi tự đến lấy." },
-      { q: "Thu mua nhanh đến mức nào?", a: "Thường trong 24 giờ sau khi bạn đồng ý giá. Thời gian tùy món đồ và vị trí." },
+      { q: "Thu mua nhanh đến mức nào?", a: "Thường trong 24 giờ sau khi bạn đồng ý giá. Nhanh như vậy vì chúng tôi sẵn có tệp người mua Việt Nam. Thời gian tùy món đồ và vị trí." },
     ],
   },
   final: {
