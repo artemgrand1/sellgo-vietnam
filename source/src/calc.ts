@@ -1,5 +1,5 @@
 // Калькулятор комиссии: точная целочисленная арифметика на BigInt.
-export type Rate = 5 | 10 | 15;
+export type Rate = 5 | 10 | 15; // на сайте сейчас фиксированно 10%
 export const MAX_PRICE = 1_000_000_000_000n; // 1 трлн VND — верхняя граница ввода
 
 export type ParseResult =
