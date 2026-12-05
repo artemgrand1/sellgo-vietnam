@@ -25,7 +25,7 @@ Short, friendly, one step per message. Replace [ ].
 >
 > **1. Market price, fast.** We sell it for ~[real price] VND, usually within 48 hours (we have our own base of Vietnamese buyers). Our fee is 10%, so you get ~[real price × 0.9] VND. No upfront payment, you pay only when it's sold. Final price confirmed after viewing.
 >
-> **2. Your price, [client price] VND.** If you'd like to try above market: we advertise and look for a buyer at your price for 2 weeks. That's 300,000 VND upfront (ads and our specialist's work), plus 10% of the sale price if it sells.
+> **2. Your price, [client price] VND.** If you'd like to try above market: we advertise and look for a buyer at your price for 2 weeks. That's 300,000 VND upfront (ads and our specialist's work).
 >
 > Which works better for you?
 
@@ -37,7 +37,9 @@ If the client's price is at or below market, skip option 2 and offer option 1 on
 
 ## 5. Client picks option 2
 
-> Sure, we'll go with your price of [price] VND. I'll send payment details for the 300,000 VND shortly. Once paid, we post within 24 hours and search for 2 weeks. If it sells, our fee is 10% of the sale price. Could you also send [missing photos/video]?
+The 10% sale fee is stated here: after the client picks option 2, always before payment details and payment. Send payment details only after the client agrees.
+
+> Sure, we'll go with your price of [price] VND. Here are all the terms so there are no surprises: 300,000 VND upfront for ads and search, 2 weeks of listing and looking for a buyer, and if it sells, our fee is 10% of the sale price. Does that work for you? If yes, I'll send payment details for the 300,000 VND and we post within 24 hours of payment. Could you also send [missing photos/video]?
 
 (Payment details come from Artem only.)
 
