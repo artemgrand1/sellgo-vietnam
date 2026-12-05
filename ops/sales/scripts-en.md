@@ -25,7 +25,7 @@ Short, friendly, one step per message. Replace [ ].
 >
 > **1. Market price, fast.** We sell it for ~[real price] VND, usually within 48 hours (we have our own base of Vietnamese buyers). Our fee is 10%, so you get ~[real price × 0.9] VND. No upfront payment, you pay only when it's sold. Final price confirmed after viewing.
 >
-> **2. Your price, [client price] VND.** If you'd like to try above market: we advertise and look for a buyer at your price for 2 weeks. That's 300,000 VND upfront (ads and our specialist's work).
+> **2. Your price, [client price] VND.** If you'd like to try above market: we advertise and look for a buyer at your price for 2 weeks. A fixed fee of [300,000] VND for ads and our specialist's work.
 >
 > Which works better for you?
 
@@ -37,16 +37,16 @@ If the client's price is at or below market, skip option 2 and offer option 1 on
 
 ## 5. Client picks option 2
 
-The 10% sale fee is stated here: after the client picks option 2, always before payment details and payment. Send payment details only after the client agrees.
+The 5% sale fee is stated here: after the client picks option 2, always before payment details and payment. Send payment details only after the client agrees.
 
-> Sure, we'll go with your price of [price] VND. Here are all the terms so there are no surprises: 300,000 VND upfront for ads and search, 2 weeks of listing and looking for a buyer, and if it sells, our fee is 10% of the sale price. Does that work for you? If yes, I'll send payment details for the 300,000 VND and we post within 24 hours of payment. Could you also send [missing photos/video]?
+> Sure, we'll look for a buyer at your price of [price] VND. Here are all the terms so there are no surprises: a fixed fee of [300,000] VND for ads and search, 2 weeks of listing and looking for a buyer, and once a buyer is found, 5% of the item's price. Does that work for you? If yes, I'll send payment details and we post within 24 hours of payment. Could you also send [missing photos/video]?
 
 (Payment details come from Artem only.)
 
 ## 6. Objections
 
 - "Can you do my price with no upfront fee?"
-  > Without upfront payment we only work at market price (option 1), where we're confident it sells fast. Above market takes time and ad spend, hence the 300,000 VND.
+  > Without upfront payment we only work at market price (option 1), where we're confident it sells fast. Above market takes time and ad spend, hence the fixed fee.
 - "10% is a lot"
   > I understand. It covers finding the buyer, all communication in Vietnamese, the viewing and a safe handover. And we usually get closer to market than resellers offer.
 - "Will you buy it yourselves?"
