@@ -304,6 +304,10 @@ function Price({ t, lang }: TP) {
             {t.price.list.map((l, i) => <li key={i}><Check className="ico" />{l}</li>)}
           </ul>
           <p className="price__no">{t.price.noPrepay}</p>
+          <div className="price__own">
+            <h3 className="price__own-t">{t.price.ownT}</h3>
+            <p>{t.price.ownD}</p>
+          </div>
           <div className="price__deco" aria-hidden="true">
             <div className="price__calc" data-anim="fin-calc"><Pic name="finance-calculator" sizes="(min-width: 1024px) 220px, 40vw" /></div>
             <div className="price__money" data-anim="fin-money"><Pic name="finance-money" sizes="(min-width: 1024px) 240px, 44vw" /></div>

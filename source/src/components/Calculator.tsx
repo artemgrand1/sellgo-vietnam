@@ -7,7 +7,7 @@ type Props = { t: Dict; lang: Lang };
 export function Calculator({ t, lang }: Props) {
   // Сумма и ставка живут здесь и не сбрасываются при смене языка
   const [raw, setRaw] = useState("4000000");
-  const [rate, setRate] = useState<Rate>(10);
+  const rate: Rate = 10; // комиссия фиксированная, 10% (решение 05.12)
   const [live, setLive] = useState("");
   const id = useId();
 
@@ -53,16 +53,6 @@ export function Calculator({ t, lang }: Props) {
       <p id={`${id}-msg`} className={"calc__msg" + (!parsed.ok && parsed.error !== "empty" ? " is-error" : "")}>
         {!parsed.ok ? t.calc.errors[parsed.error] : " "}
       </p>
-
-      <fieldset className="calc__rate">
-        <legend>{t.calc.rate}</legend>
-        {([5, 10, 15] as const).map((r) => (
-          <label key={r} className="calc__chip">
-            <input type="radio" name={`${id}-rate`} value={r} checked={rate === r} onChange={() => setRate(r)} />
-            <span>{r}%</span>
-          </label>
-        ))}
-      </fieldset>
 
       <div className="calc__ex">
         <span>{t.calc.examples}</span>
