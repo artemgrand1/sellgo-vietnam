@@ -6,10 +6,12 @@ Short, friendly, one step per message. Replace [ ].
 
 > Hi! This is Sell&Go, thanks for reaching out 🙌
 > To tell you right away what your item can really sell for, please send:
-> 1. What it is: model, year, condition (for a bike: mileage and papers / blue card)
-> 2. 3–5 photos or a short video
-> 3. City and area
-> 4. Your asking price and by when you need to sell
+> 1. What it is: model, when you bought it / how long you've used it, condition and any defects
+> 2. 3–5 photos (electronics switched on; for a bike: odometer and papers / cà vẹt)
+> 3. The minimum you want in hand
+> 4. Where buyers can see it: address or area (map pin) and which days/hours
+> 5. Can a buyer test it on the spot (switch on, test ride)? Payment at viewing: cash or bank transfer?
+> 6. By what date you need to sell (departure date)
 >
 > And where did you find us? It helps us see which ads work.
 
